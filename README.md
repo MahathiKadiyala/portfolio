@@ -1,13 +1,2 @@
-# Portfolio
-
-My personal portfolio website built with React and Tailwind CSS.
-
-## Tech Stack
-
-- React
-- Tailwind CSS
-- JavaScript
-
-## Status
-
-🚧 Currently under development.
+# Kadiyala Lakshmi Mahathi | Portfolio
+My projects, internship experience, certifications, and achievements, built with React, Tailwind CSS, and Vite.

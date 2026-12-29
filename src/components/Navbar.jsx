@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
-import { FaMoon, FaSun, FaBars, FaTimes } from "react-icons/fa";
+import { Moon, Sun, Menu, X, ArrowUpRight } from "lucide-react";
 
 export default function Navbar() {
-  const [dark, setDark] = useState(true);
+  const [dark, setDark] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -15,83 +15,62 @@ export default function Navbar() {
 
   const links = [
     { name: "About", href: "#about" },
+    { name: "Experience", href: "#experience" },
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
     { name: "Education", href: "#education" },
     { name: "Certificates", href: "#certificates" },
+    { name: "Achievements", href: "#achievements" },
     { name: "Contact", href: "#contact" },
   ];
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-md">
-
-      <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
-
-        <a
-          href="#"
-          className="text-2xl font-bold text-blue-600"
-        >
+    <nav
+      aria-label="Main"
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && menuOpen) {
+          setMenuOpen(false);
+          document.getElementById("menu").focus();
+        }
+      }}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget))
+          setMenuOpen(false);
+      }}
+    >
+      <div className="bar mx-auto">
+        <a className="brand" href="#" onClick={() => setMenuOpen(false)}>
           Mahathi
         </a>
-
-        {/* Desktop Menu */}
-        <div className="hidden md:flex items-center gap-8">
-
+        <button
+          id="menu"
+          aria-label="Menu"
+          aria-controls="links"
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? <X /> : <Menu />}
+        </button>
+        <div id="links" className={menuOpen ? "open" : ""}>
           {links.map((link) => (
             <a
-              key={link.name}
-              href={link.href}
-              className="hover:text-blue-600 transition"
-            >
-              {link.name}
-            </a>
-          ))}
-
-          <button
-            onClick={() => setDark(!dark)}
-            className="text-xl"
-          >
-            {dark ? <FaSun /> : <FaMoon />}
-          </button>
-
-        </div>
-
-        {/* Mobile Buttons */}
-        <div className="md:hidden flex items-center gap-4">
-
-          <button onClick={() => setDark(!dark)}>
-            {dark ? <FaSun /> : <FaMoon />}
-          </button>
-
-          <button onClick={() => setMenuOpen(!menuOpen)}>
-            {menuOpen ? <FaTimes /> : <FaBars />}
-          </button>
-
-        </div>
-
-      </div>
-
-      {/* Mobile Menu */}
-      {menuOpen && (
-
-        <div className="md:hidden bg-white dark:bg-slate-900 px-6 pb-6">
-
-          {links.map((link) => (
-
-            <a
-              key={link.name}
+              key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="block py-3 hover:text-blue-600"
             >
               {link.name}
+              {link.href === "#contact" && <ArrowUpRight />}
             </a>
-
           ))}
-
         </div>
-
-      )}
+        <button
+          aria-label="Dark mode"
+          aria-pressed={dark}
+          onClick={() => setDark(!dark)}
+        >
+          {dark ? <Sun /> : <Moon />}
+        </button>
+      </div>
     </nav>
   );
 }

@@ -1,0 +1,112 @@
+export const experience = [
+  {
+    company: "Technical Hub Pvt. Ltd.",
+    role: "Full Stack Development Intern",
+    dates: "May 4 – June 26, 2026",
+    location: "Surampalem, India",
+    certificate: "/certificates/technical-hub.jpeg",
+    highlights: [
+      "Completed an 8-week summer internship focused on building modern web applications.",
+      "Worked with React for interactive interfaces, Express.js for RESTful APIs, and MongoDB for data storage.",
+    ],
+  },
+];
+
+export const projects = [
+  {
+    title: "Work Mithra - AI Powered Multilingual Service Platform",
+    description:
+      "An AI-powered assistant built to provide intelligent responses and assist users with various tasks. Designed using modern web technologies with a focus on user experience and scalability.",
+    tech: ["Python", "FastAPI", "React", "AI"],
+    github: "https://github.com/MahathiKadiyala/Work_Mithra",
+  },
+  {
+    title: "Blood Bank Management System",
+    description:
+      "A desktop application developed using Java Swing and MySQL to manage blood donors, blood inventory, hospitals, and blood requests efficiently.",
+    tech: ["Java", "Java Swing", "MySQL"],
+    github:
+      "https://github.com/MahathiKadiyala/Java-project--Blood-Bank-Management-System",
+  },
+  {
+    title: "CollabSpace",
+    description:
+      "A workspace for student and hackathon teams to assign tasks, share files, and discuss work in real time. Teams can switch between board, list, and calendar views and track progress as tasks are completed.",
+    tech: ["React", "FastAPI", "PostgreSQL", "SQLite"],
+    github: "https://github.com/MahathiKadiyala/CollabSpace",
+  },
+  {
+    title: "AI Road & Vehicle Safety System",
+    description:
+      "A platform that maps reported road hazards, detects road damage in images, and checks vehicle wear against safety rules. It also estimates accident risk along road corridors and shows which factors influence each estimate.",
+    tech: ["Python", "FastAPI", "PostGIS", "YOLOv8", "XGBoost", "TreeSHAP"],
+    github: "https://github.com/MahathiKadiyala/AI-Road-Vehicle-Safety-System",
+  },
+];
+
+export const codingProfiles = [
+  { name: "LeetCode", url: "https://leetcode.com/u/Mahathi_Kadiyala_06/" },
+  { name: "CodeChef", url: "https://www.codechef.com/users/mahathi84" },
+  { name: "HackerRank", url: "https://www.hackerrank.com/profile/24b11ds084" },
+  {
+    name: "GeeksforGeeks",
+    url: "https://www.geeksforgeeks.org/profile/24b11d7zg4?tab=activity",
+  },
+];
+
+export const skillCategories = [
+  {
+    title: "Programming Languages",
+    skills: ["Python", "Java", "C++", "JavaScript"],
+  },
+  {
+    title: "Frontend",
+    skills: ["HTML", "CSS", "React", "Tailwind CSS"],
+  },
+  {
+    title: "Backend",
+    skills: ["Node.js", "Express.js", "FastAPI"],
+  },
+  {
+    title: "Databases",
+    skills: ["SQL", "MySQL", "MongoDB"],
+  },
+  {
+    title: "Machine Learning & Deep Learning",
+    skills: [
+      "Deep Learning",
+      "Pandas",
+      "NumPy",
+      "Scikit-Learn (Learning)",
+      "Machine Learning (Learning)",
+    ],
+  },
+  {
+    title: "Tools",
+    skills: ["Git", "GitHub", "VS Code", "Postman"],
+  },
+];
+
+export const certificates = [
+  {
+    title: "Microsoft Office Specialist: Excel 2019 Associate",
+    year: "December 21, 2024",
+    pdf: "/certificates/excel.pdf",
+  },
+  {
+    title: "Microsoft Certified: Power Platform Fundamentals",
+    year: "May 15, 2025",
+    pdf: "/certificates/power-platform-fundamentals.pdf",
+  },
+];
+
+export const achievements = [
+  {
+    title: "Hack with Aditya 2026",
+    pdf: "/certificates/hack-with-aditya.pdf",
+    description:
+      "Our team placed in the top 8 at Hack with Aditya. We received a certificate and AI credits for Work Mithra.",
+    recognition:
+      "Certificate of Recognition for team HWA26-BVMR · $120 AI subscription award",
+  },
+];
