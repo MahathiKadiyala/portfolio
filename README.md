@@ -1,2 +1,2 @@
 # Kadiyala Lakshmi Mahathi | Portfolio
-My projects, internship experience, certifications, and achievements, built with React, Tailwind CSS, and Vite.
+[View my live portfolio](https://mahathi-kadiyala-portfolio.vercel.app/) for my projects, internship experience, certifications, and achievements.
