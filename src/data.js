@@ -89,6 +89,12 @@ export const skillCategories = [
 
 export const certificates = [
   {
+    title: "C++ Essentials 1, C++ Essentials 2 & C++ Advanced",
+    issuer: "Cisco Networking Academy",
+    year: "November 2025 – January 2026",
+    pdf: "/certificates/cisco-cpp.pdf",
+  },
+  {
     title: "Microsoft Office Specialist: Excel 2019 Associate",
     year: "December 21, 2024",
     pdf: "/certificates/excel.pdf",
