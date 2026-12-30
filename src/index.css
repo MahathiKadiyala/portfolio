@@ -358,6 +358,23 @@ footer {
   padding: 28px 0;
   font-size: 14px;
 }
+@media (min-width: 661px) {
+  #skills > div {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #skills > div > div {
+    flex: 1 1 30%;
+  }
+  #skills > div > .order-last {
+    flex-basis: 100%;
+  }
+}
+@media (min-width: 661px) and (max-width: 1000px) {
+  #skills > div > div {
+    flex-basis: 45%;
+  }
+}
 @media (max-width: 1000px) {
   :is(#projects, #skills, #certificates) > div {
     grid-template-columns: repeat(2, minmax(0, 1fr));

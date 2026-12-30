@@ -29,15 +29,29 @@ export default function Skills() {
         {skillCategories.map((category, index) => {
           const Icon = icons[index] ?? CodeXml;
           return (
-            <div key={category.title}>
+            <div
+              key={category.title}
+              className={category.groups ? "col-span-full order-last" : ""}
+            >
               <h3>
                 <Icon aria-hidden="true" />
                 {category.title}
               </h3>
-              <div>
-                {category.skills.map((skill) => (
-                  <span key={skill}>{skill}</span>
-                ))}
+              <div
+                className={category.groups ? "grid gap-5 md:grid-cols-3" : ""}
+              >
+                {category.groups
+                  ? category.groups.map((group) => (
+                      <div key={group.title}>
+                        <h4 className="text-sm font-bold">{group.title}</h4>
+                        {group.skills.map((skill) => (
+                          <span key={skill}>{skill}</span>
+                        ))}
+                      </div>
+                    ))
+                  : category.skills.map((skill) => (
+                      <span key={skill}>{skill}</span>
+                    ))}
               </div>
             </div>
           );

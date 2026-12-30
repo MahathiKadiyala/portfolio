@@ -16,8 +16,15 @@ export const projects = [
   {
     title: "Work Mithra - AI Powered Multilingual Service Platform",
     description:
-      "An AI-powered assistant built to provide intelligent responses and assist users with various tasks. Designed using modern web technologies with a focus on user experience and scalability.",
-    tech: ["Python", "FastAPI", "React", "AI"],
+      "WorkMithra helps people find and book nearby skilled workers, even when they speak different languages. Customers can describe a job by voice, and real-time chat translation lets both sides discuss the work in their own language.",
+    tech: [
+      "React Native",
+      "Expo",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Sarvam AI",
+    ],
     github: "https://github.com/MahathiKadiyala/Work_Mithra",
   },
   {
@@ -73,12 +80,41 @@ export const skillCategories = [
   },
   {
     title: "Machine Learning & Deep Learning",
-    skills: [
-      "Deep Learning",
-      "Pandas",
-      "NumPy",
-      "Scikit-Learn (Learning)",
-      "Machine Learning (Learning)",
+    groups: [
+      {
+        title: "Machine Learning",
+        skills: [
+          "Linear Regression",
+          "KNN",
+          "Naive Bayes",
+          "Decision Trees",
+          "Random Forest",
+          "K-Means Clustering",
+        ],
+      },
+      {
+        title: "Deep Learning",
+        skills: [
+          "CNNs",
+          "RNNs",
+          "LSTMs",
+          "Transfer Learning",
+          "ResNet18",
+          "MobileNetV2",
+        ],
+      },
+      {
+        title: "Libraries & Frameworks",
+        skills: [
+          "NumPy",
+          "Pandas",
+          "scikit-learn",
+          "TensorFlow",
+          "Keras",
+          "PyTorch",
+          "OpenCV",
+        ],
+      },
     ],
   },
   {
