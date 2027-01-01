@@ -366,8 +366,8 @@ footer {
   #skills > div > div {
     flex: 1 1 30%;
   }
-  #skills > div > .order-last {
-    flex-basis: 100%;
+  #projects > div > div:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 @media (min-width: 661px) and (max-width: 1000px) {

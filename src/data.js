@@ -14,6 +14,20 @@ export const experience = [
 
 export const projects = [
   {
+    title: "NiyamNetra — Legal Metrology Compliance Platform",
+    description:
+      "NiyamNetra helps inspectors spot missing or misleading information on packaged goods. It reads prices, net quantities, and other details from label photos and flags potential violations for review.",
+    tech: [
+      "React Native",
+      "Expo",
+      "FastAPI",
+      "PostgreSQL",
+      "OpenCV",
+      "Google Cloud Vision API",
+    ],
+    github: "https://github.com/MahathiKadiyala/NiyamNetra",
+  },
+  {
     title: "Work Mithra - AI Powered Multilingual Service Platform",
     description:
       "WorkMithra helps people find and book nearby skilled workers, even when they speak different languages. Customers can describe a job by voice, and real-time chat translation lets both sides discuss the work in their own language.",
@@ -64,62 +78,75 @@ export const codingProfiles = [
 export const skillCategories = [
   {
     title: "Programming Languages",
-    skills: ["Python", "Java", "C++", "JavaScript"],
+    skills: ["C", "C++", "Python"],
   },
   {
     title: "Frontend",
-    skills: ["HTML", "CSS", "React", "Tailwind CSS"],
+    skills: ["HTML", "CSS", "JavaScript", "React"],
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "FastAPI"],
+    skills: ["FastAPI", "REST APIs"],
   },
   {
     title: "Databases",
-    skills: ["SQL", "MySQL", "MongoDB"],
+    skills: ["SQL", "PostgreSQL", "MongoDB", "Supabase"],
   },
   {
-    title: "Machine Learning & Deep Learning",
-    groups: [
-      {
-        title: "Machine Learning",
-        skills: [
-          "Linear Regression",
-          "KNN",
-          "Naive Bayes",
-          "Decision Trees",
-          "Random Forest",
-          "K-Means Clustering",
-        ],
-      },
-      {
-        title: "Deep Learning",
-        skills: [
-          "CNNs",
-          "RNNs",
-          "LSTMs",
-          "Transfer Learning",
-          "ResNet18",
-          "MobileNetV2",
-        ],
-      },
-      {
-        title: "Libraries & Frameworks",
-        skills: [
-          "NumPy",
-          "Pandas",
-          "scikit-learn",
-          "TensorFlow",
-          "Keras",
-          "PyTorch",
-          "OpenCV",
-        ],
-      },
+    title: "Developer Tools",
+    skills: ["Git", "GitHub", "VS Code", "Google Colab"],
+  },
+  {
+    title: "Soft Skills",
+    skills: [
+      "Problem-Solving",
+      "Communication",
+      "Team Collaboration",
+      "Time Management",
     ],
   },
   {
-    title: "Tools",
-    skills: ["Git", "GitHub", "VS Code", "Postman"],
+    title: "Artificial Intelligence",
+    skills: [
+      "Agentic AI",
+      "AI Agents",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+    ],
+  },
+  {
+    title: "Machine Learning",
+    skills: [
+      "Linear Regression",
+      "Logistic Regression",
+      "Decision Trees",
+      "Random Forest",
+      "K-Means Clustering",
+      "scikit-learn",
+    ],
+  },
+  {
+    title: "Deep Learning",
+    skills: [
+      "CNNs",
+      "RNNs",
+      "LSTMs",
+      "Transfer Learning",
+      "YOLO",
+      "TensorFlow",
+      "PyTorch",
+    ],
+  },
+  {
+    title: "Core CS",
+    skills: [
+      "Data Structures & Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Operating Systems",
+    ],
   },
 ];
 
@@ -143,6 +170,11 @@ export const certificates = [
 ];
 
 export const achievements = [
+  {
+    title: "VEDA Technical Fest",
+    description:
+      "Placed in the top 10 in the AI Agent Challenge at VEDA Technical Fest.",
+  },
   {
     title: "Hack with Aditya 2026",
     pdf: "/certificates/hack-with-aditya.pdf",

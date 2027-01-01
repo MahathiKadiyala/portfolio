@@ -4,6 +4,10 @@ import {
   Server,
   Database,
   BrainCircuit,
+  Bot,
+  Network,
+  Users,
+  Cpu,
   Wrench,
 } from "lucide-react";
 import { codingProfiles, skillCategories } from "../data";
@@ -20,38 +24,35 @@ const brands = {
   HackerRank: SiHackerrank,
   GeeksforGeeks: SiGeeksforgeeks,
 };
-const icons = [CodeXml, PanelsTopLeft, Server, Database, BrainCircuit, Wrench];
+const icons = {
+  "Programming Languages": CodeXml,
+  Frontend: PanelsTopLeft,
+  Backend: Server,
+  Databases: Database,
+  "Developer Tools": Wrench,
+  "Soft Skills": Users,
+  "Artificial Intelligence": Bot,
+  "Machine Learning": BrainCircuit,
+  "Deep Learning": Network,
+  "Core CS": Cpu,
+};
 export default function Skills() {
   return (
     <section id="skills">
       <h2>Technical Skills</h2>
       <div>
-        {skillCategories.map((category, index) => {
-          const Icon = icons[index] ?? CodeXml;
+        {skillCategories.map((category) => {
+          const Icon = icons[category.title] ?? CodeXml;
           return (
-            <div
-              key={category.title}
-              className={category.groups ? "col-span-full order-last" : ""}
-            >
+            <div key={category.title}>
               <h3>
                 <Icon aria-hidden="true" />
                 {category.title}
               </h3>
-              <div
-                className={category.groups ? "grid gap-5 md:grid-cols-3" : ""}
-              >
-                {category.groups
-                  ? category.groups.map((group) => (
-                      <div key={group.title}>
-                        <h4 className="text-sm font-bold">{group.title}</h4>
-                        {group.skills.map((skill) => (
-                          <span key={skill}>{skill}</span>
-                        ))}
-                      </div>
-                    ))
-                  : category.skills.map((skill) => (
-                      <span key={skill}>{skill}</span>
-                    ))}
+              <div>
+                {category.skills.map((skill) => (
+                  <span key={skill}>{skill}</span>
+                ))}
               </div>
             </div>
           );
